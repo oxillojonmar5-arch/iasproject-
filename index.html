@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J's SECRET VAULT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🔐 J's SECRET VAULT</h1>
+  <p>Turn your message into a secret code</p>
+</header>
+
+<main>
+  <section class="card">
+    <div class="card-title">1. Your Message <span>STEP 1</span></div>
+    <textarea id="msgInput" placeholder="Write something secret here..."></textarea>
+
+    <div class="key-box">
+      <label>Secret Key:</label>
+      <input type="number" id="keyInput" value="3" min="1" max="25">
+    </div>
+
+    <div class="btn-group">
+      <button class="btn btn-orange" onclick="runEncrypt()">Encrypt Message</button>
+      <button class="btn btn-blue" onclick="runDecrypt()">Decrypt Message</button>
+      <button class="btn btn-dark" onclick="runClear()">Clear All</button>
+    </div>
+  </section>
+
+  <section class="card result">
+    <div class="card-title">2. Secret Code <span>ENCRYPTED</span></div>
+    <textarea id="msgEncrypted" readonly placeholder="Your encrypted message will appear here..."></textarea>
+    <button class="btn btn-copy" onclick="copyCode()">Copy Code</button>
+  </section>
+
+  <section class="card result">
+    <div class="card-title">3. Original Message <span>DECRYPTED</span></div>
+    <textarea id="msgDecrypted" readonly placeholder="Decrypted message will appear here..."></textarea>
+  </section>
+</main>
+
+<footer>Made by Jon Mar • J's SECRET VAULT • 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
